@@ -23,5 +23,5 @@
 
 <div style="margin:0 0 20px;">
   <h4 style="display:inline; margin:0 10px 0 0;">Conference Reviewer / PC Member:</h4>
-  <autocolor>CVPR, ECCV, ICCV, AAAI, MICCAI, ISBI, BMVC, ACCV</autocolor>
+  <autocolor>CVPR, ECCV, ICCV, AAAI, MICCAI, ISBI, IPMI, BMVC, ACCV</autocolor>
 </div>
