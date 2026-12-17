@@ -10,12 +10,14 @@
     ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM),
     ACM Transactions on Computing for Healthcare,
     NPJ Heritage Science,
+    Scientific Data,
+    Journal of Advanced Research,
     Pattern Recognition (PR),
     Applied Soft Computing,
     Engineering Applications of Artificial Intelligence (EAAI), 
     Neurocomputing,
     Computer Vision and Image Understanding,
-    Image and Vision Computing
+    Computer Science Review
   </autocolor>
 </div>
 
